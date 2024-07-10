@@ -1,0 +1,1 @@
+The SC_Core_Enginge handles all the relevant game events
